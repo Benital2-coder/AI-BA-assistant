@@ -1,0 +1,37 @@
+business-analyst-ai/
+├── prisma/
+│   └── schema.prisma
+├── src/
+│   ├── app/
+│   │   ├── (auth)/
+│   │   │   ├── login/page.tsx
+│   │   │   └── register/page.tsx
+│   │   ├── (dashboard)/
+│   │   │   ├── dashboard/page.tsx
+│   │   │   ├── analysis/page.tsx
+│   │   │   ├── reports/page.tsx
+│   │   │   ├── chat/page.tsx
+│   │   │   └── settings/page.tsx
+│   │   ├── api/
+│   │   │   ├── auth/[...nextauth]/route.ts
+│   │   │   ├── analysis/route.ts
+│   │   │   ├── chat/route.ts
+│   │   │   └── reports/route.ts
+│   │   ├── layout.tsx
+│   │   └── page.tsx
+│   ├── components/
+│   │   ├── ui/
+│   │   ├── dashboard/
+│   │   ├── analysis/
+│   │   └── chat/
+│   ├── lib/
+│   │   ├── prisma.ts
+│   │   ├── auth.ts
+│   │   ├── openai.ts
+│   │   └── utils.ts
+│   └── types/
+│       └── index.ts
+├── .env.local
+├── package.json
+├── tailwind.config.ts
+└── tsconfig.json
